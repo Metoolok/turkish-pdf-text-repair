@@ -58,10 +58,6 @@ The script has no dictionary file. It joins a split word when the whole word app
 - Formulas are not repaired.
 - Some split words remain, mostly in short documents. Parts that are also real words, such as `ısı` in `say ısı`, are left alone.
 
-## How it was made
-
-Built with AI assistance.
-
 ## License
 
 [MIT](LICENSE)
