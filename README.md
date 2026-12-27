@@ -1,3 +1,5 @@
+It is also on [Agensi](https://www.agensi.io/skills/turkish-pdf-text-repair), free to use.
+
 # Turkish PDF Text Repair
 
 An agent skill and a small Python script that repair the damaged text you get when you copy or extract text from Turkish PDFs.
